@@ -19,9 +19,9 @@ const projects = [
   },
   {
     id: "ecommerce",
-    title: "Lumière — Luxury Fashion Store",
-    desc: "Crafted a premium shopping experience that increased conversion rate by 40% and reduced cart abandonment significantly.",
-    image: "/images/project_ecommerce.png",
+    title: "Tokoloka — E-Commerce Platform",
+    desc: "A modern Indonesian e-commerce platform featuring seamless product discovery, flash sales, local payment integrations, and an intuitive shopping experience.",
+    image: "/images/tokoloka_ecommerce.jpg",
     tags: ["E-Commerce", "Web"],
     stats: [{ icon: <Clock size={16} />, text: "8 weeks" }],
     featured: false,
@@ -69,8 +69,8 @@ const Projects = () => {
 
         <div className="projects-grid">
           {projects.map((project, idx) => (
-            <div 
-              key={project.id} 
+            <div
+              key={project.id}
               className={`project-card ${project.featured ? "featured" : ""} fade-in-up fade-delay-${idx}`}
             >
               <div className="project-image">
