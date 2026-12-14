@@ -32,8 +32,8 @@ const About = () => {
           <div className="about-image-wrap fade-in-up">
             <div className="about-img-container">
               <Image
-                src="/images/hero_profile.png"
-                alt="About Fuad Baharudin"
+                src="/images/foto.jpeg"
+                alt="About Fuad Baharudin - Product Designer"
                 width={500}
                 height={625}
                 className="about-img"
@@ -60,7 +60,7 @@ const About = () => {
             </p>
             <p className="about-desc fade-in-up fade-delay-2">
               From early-stage startups to Fortune 500 companies, I've helped shape
-              products that are used by millions of people worldwide. I believe great 
+              products that are used by millions of people worldwide. I believe great
               design is invisible — it just works.
             </p>
 

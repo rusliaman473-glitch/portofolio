@@ -136,7 +136,7 @@ const Hero = () => {
             <div className="hero-image-wrap">
               <div className="hero-image-ring"></div>
               <Image
-                src="/images/hero_profile.png"
+                src="/images/foto.jpeg"
                 alt="Fuad Baharudin - UI/UX Designer"
                 width={420}
                 height={420}
