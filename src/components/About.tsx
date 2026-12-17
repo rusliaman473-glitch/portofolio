@@ -41,7 +41,7 @@ const About = () => {
               <div className="about-img-overlay"></div>
             </div>
             <div className="about-img-card">
-              <div className="exp-number">5+</div>
+              <div className="exp-number">3+</div>
               <div className="exp-label">Years of Experience</div>
             </div>
           </div>

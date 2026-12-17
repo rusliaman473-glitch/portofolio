@@ -2,9 +2,11 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { List, X } from "@phosphor-icons/react";
 
 const Navbar = () => {
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
@@ -12,6 +14,11 @@ const Navbar = () => {
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 60);
+
+      if (pathname !== "/") {
+        setActiveSection(pathname.startsWith("/projects") ? "projects" : "");
+        return;
+      }
 
       const sections = document.querySelectorAll("section[id]");
       let current = "";
@@ -24,22 +31,23 @@ const Navbar = () => {
       setActiveSection(current);
     };
 
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [pathname]);
 
   const navLinks = [
-    { name: "About", href: "#about" },
-    { name: "Work", href: "#projects" },
-    { name: "Skills", href: "#skills" },
-    { name: "Reviews", href: "#testimonials" },
+    { name: "About", href: "/#about", sectionId: "about" },
+    { name: "Skills", href: "/#skills", sectionId: "skills" },
+    { name: "Work", href: "/#projects", sectionId: "projects" },
+    { name: "Reviews", href: "/#testimonials", sectionId: "testimonials" },
   ];
 
   return (
     <nav className={`navbar ${scrolled ? "scrolled" : ""}`}>
       <div className="container">
         <div className="nav-inner">
-          <Link href="#hero" className="nav-logo">
+          <Link href="/#hero" className="nav-logo">
             FB.
           </Link>
 
@@ -56,7 +64,7 @@ const Navbar = () => {
               <li key={link.name}>
                 <Link
                   href={link.href}
-                  className={activeSection === link.href.substring(1) ? "active" : ""}
+                  className={activeSection === link.sectionId ? "active" : ""}
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {link.name}
@@ -65,7 +73,7 @@ const Navbar = () => {
             ))}
             <li>
               <Link
-                href="#contact"
+                href="/#contact"
                 className="nav-cta"
                 onClick={() => setMobileMenuOpen(false)}
               >

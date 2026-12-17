@@ -16,7 +16,7 @@ const Hero = () => {
 
   useEffect(() => {
     // Counter Animation
-    const targetCounts = { projects: 50, clients: 30, exp: 5 };
+    const targetCounts = { projects: 50, clients: 30, exp: 3 };
     const duration = 1800;
     const startTime = Date.now();
 
@@ -102,7 +102,7 @@ const Hero = () => {
             </h1>
 
             <p className="hero-desc">
-              I'm <strong>Fuad Baharudin</strong>, a Senior UI/UX Designer with 5+ years of experience
+              I'm <strong>Fuad Baharudin</strong>, a Senior UI/UX Designer with 3+ years of experience
               creating intuitive, beautiful, and conversion-driven digital products for startups
               and enterprise brands.
             </p>
