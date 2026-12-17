@@ -771,6 +771,8 @@ section {
   border: 1px solid var(--border);
   transition: var(--transition);
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card:hover {
@@ -840,6 +842,9 @@ section {
 
 .project-content {
   padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .project-tags {
@@ -890,8 +895,8 @@ section {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 1rem;
-  padding-top: 1rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
   border-top: 1px solid var(--border);
 }
 
@@ -1783,6 +1788,10 @@ footer {
     gap: 3rem;
   }
   .testimonials-grid { grid-template-columns: 1fr 1fr; }
+  .case-study-meta-grid,
+  .case-study-more-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 768px) {

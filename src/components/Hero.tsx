@@ -11,12 +11,12 @@ const Hero = () => {
     "✦ Let's build something great",
   ];
 
-  const [counts, setCounts] = useState({ projects: 0, clients: 0, exp: 0 });
+  const [counts, setCounts] = useState({ projects: 0, exp: 0 });
   const [badgeText, setBadgeText] = useState(phrases[0]);
 
   useEffect(() => {
     // Counter Animation
-    const targetCounts = { projects: 50, clients: 30, exp: 3 };
+    const targetCounts = { projects: 10, exp: 3 };
     const duration = 1800;
     const startTime = Date.now();
 
@@ -27,7 +27,6 @@ const Hero = () => {
 
       setCounts({
         projects: Math.round(targetCounts.projects * eased),
-        clients: Math.round(targetCounts.clients * eased),
         exp: Math.round(targetCounts.exp * eased),
       });
 
@@ -122,8 +121,8 @@ const Hero = () => {
                 <span className="stat-label">Projects Done</span>
               </div>
               <div className="stat-item">
-                <span className="stat-number">{counts.clients}+</span>
-                <span className="stat-label">Happy Clients</span>
+                <span className="stat-number">Good</span>
+                <span className="stat-label">Communication</span>
               </div>
               <div className="stat-item">
                 <span className="stat-number">{counts.exp}+</span>
@@ -147,7 +146,7 @@ const Hero = () => {
               <div className="hero-floating-card card-2">
                 <div className="card-icon cyan"><RocketLaunch size={20} weight="fill" /></div>
                 <div className="card-text">
-                  <strong>50+ Projects</strong>
+                  <strong>10+ Projects</strong>
                   <span>Successfully Shipped</span>
                 </div>
               </div>

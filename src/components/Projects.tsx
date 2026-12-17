@@ -40,7 +40,7 @@ const Projects = () => {
           {projects.map((project, idx) => (
             <div
               key={project.slug}
-              className={`project-card ${project.featured ? "featured" : ""} fade-in-up fade-delay-${idx}`}
+              className={`project-card ${project.featured ? "featured" : ""} fade-in-up fade-delay-${idx % 3}`}
             >
               <Link href={`/projects/${project.slug}`} className="project-image">
                 <Image

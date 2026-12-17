@@ -43,7 +43,7 @@ export const projects: ProjectCaseStudy[] = [
       { type: "duration", text: "12 weeks" },
       { type: "impact", text: "2M+ users impacted" },
     ],
-    featured: true,
+    featured: false,
     role: "UI/UX Designer",
     timeline: "12 Weeks",
     platform: "Web Application & Responsive Mobile",

@@ -37,7 +37,11 @@ export default async function ProjectCaseStudyPage({ params }: Props) {
     notFound();
   }
 
-  const otherProjects = projects.filter((item) => item.slug !== project.slug);
+  const currentIndex = projects.findIndex((item) => item.slug === project.slug);
+  const otherProjects = [
+    ...projects.slice(currentIndex + 1),
+    ...projects.slice(0, currentIndex),
+  ].slice(0, 3);
 
   return <CaseStudyView project={project} otherProjects={otherProjects} />;
 }
